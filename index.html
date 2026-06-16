@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Serviços MZ</title>
+<link rel="stylesheet" href="style.css/estilo.css">
+</head>
+<body>
+
+<!--  PÁGINA PRINCIPAL -->
+
+<div class="topo">
+  <div class="logo">
+    <img class="bandeira1" src="img/bandeira de mz.jpg" alt="Bandeira de Moçambique">
+    <div class="logo-texto">
+      <h2>Serviços MZ</h2>
+      <p>Trabalhadores de Confiança</p>
+    </div>
+  </div>
+  <a href="https://wa.me/message/XNWNNNXN2AOGM1" class="btn-cadastrar">+ Cadastrar-se</a>
+</div>
+
+<div class="hero">
+  <h1>Encontre o Profissional Certo</h1>
+  <p>Mecânicos, Eletricistas, Canalizadores e muito mais em Moçambique</p>
+</div>
+
+<div class="categorias">
+
+  <div class="card">
+    <img class="card-img" src="img/mecanico.jpg" alt="Mecânico">
+    <div class="card-body">
+      <h3>Mecânico</h3>
+      <p>1 profissionais disponíveis</p>
+      <button class="btn-ver" onclick="abrirCategoria('Mecânicos', 'mecanicos')">Ver Mecânicos</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="card-img" src="img/eletrecista.jpg" alt="Eletricista">
+    <div class="card-body">
+      <h3>Eletricista</h3>
+      <p>2 profissionais disponíveis</p>
+      <button class="btn-ver" onclick="abrirCategoria('Eletricistas', 'eletricistas')">Ver Eletricistas</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="card-img" src="img/canalizadorr (1).jpg" alt="Canalizador">
+    <div class="card-body">
+      <h3>Canalizador</h3>
+      <p>2 profissionais disponíveis</p>
+      <button class="btn-ver" onclick="abrirCategoria('Canalizadores', 'canalizadores')">Ver Canalizadores</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="card-img" src="img/pedreiro.jpg" alt="Pedreiro">
+    <div class="card-body">
+      <h3>Pedreiro</h3>
+      <p>0 profissionais disponíveis</p>
+      <button class="btn-ver" onclick="abrirCategoria('Pedreiros', 'pedreiros')">Ver Pedreiros</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="card-img" src="img/carpinteiro.jpg" alt="Carpinteiro">
+    <div class="card-body">
+      <h3>Carpinteiro</h3>
+      <p>2 profissionais disponíveis</p>
+      <button class="btn-ver" onclick="abrirCategoria('Carpinteiros', 'carpinteiros')">Ver Carpinteiros</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="card-img" src="img/pintor.jpg" alt="Pintor">
+    <div class="card-body">
+      <h3>Pintor</h3>
+      <p>1 profissionais disponíveis</p>
+      <button class="btn-ver" onclick="abrirCategoria('Pintores', 'pintores')">Ver Pintores</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="card-img" src="img/seralheiro.jpg" alt="Serralheiro">
+    <div class="card-body">
+      <h3>Serralheiro</h3>
+      <p>0 profissionais disponíveis</p>
+      <button class="btn-ver" onclick="abrirCategoria('Serralheiros', 'serralheiros')">Ver Serralheiros</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="card-img" src="img/jardineiro.jpg" alt="Jardineiro">
+    <div class="card-body">
+      <h3>Jardineiro</h3>
+      <p>0 profissionais disponíveis</p>
+      <button class="btn-ver" onclick="abrirCategoria('Jardineiros', 'jardineiros')">Ver Jardineiros</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="card-img" src="img/tecnico de ac.jpg" alt="Técnico A/C">
+    <div class="card-body">
+      <h3>Técnico A/C</h3>
+      <p>0 profissionais disponíveis</p>
+      <button class="btn-ver" onclick="abrirCategoria('Técnicos de A/C', 'tecnicos-ac')">Ver Técnicos A/C</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="card-img" src="img/tecnico de informatica.jpg" alt="Técnico Informática">
+    <div class="card-body">
+      <h3>Técnico Informática</h3>
+      <p>0 profissionais disponíveis</p>
+      <button class="btn-ver" onclick="abrirCategoria('Técnicos de Informática', 'tecnicos-info')">Ver Técnicos Informática</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="card-img" src="img/motorista.jpg" alt="Motorista">
+    <div class="card-body">
+      <h3>Motorista</h3>
+      <p>0 profissionais disponíveis</p>
+      <button class="btn-ver" onclick="abrirCategoria('Motoristas', 'motoristas')">Ver Motoristas</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="card-img" src="img/seguranca.jpg" alt="Segurança">
+    <div class="card-body">
+      <h3>Segurança</h3>
+      <p>0 profissionais disponíveis</p>
+      <button class="btn-ver" onclick="abrirCategoria('Seguranças', 'segurancas')">Ver Seguranças</button>
+    </div>
+  </div>
+
+</div>
+
+<div class="estatisticas">
+  <div class="box"><h2>13</h2><p>Profissionais</p></div>
+  <div class="box"><h2>12</h2><p>Categorias</p></div>
+  <div class="box"><h2>87,99%</h2><p>Avaliações Positivas</p></div>
+</div>
+
+<footer>
+  <div class="rodape">
+    Encontre eletricistas, mecânicos, pintores, canalizadores, pedreiros, jardineiros, seguranças, técnicos de informática e muito mais em Moçambique. ☎ 848756578 / 860595745
+  </div>
+</footer>
+
+
+<!-- ═══ OVERLAY DE CATEGORIA (TELA CHEIA) ════════════════════════ -->
+
+<div class="overlay" id="overlay">
+  <div class="overlay-topo">
+    <button class="btn-voltar" onclick="fecharCategoria()" title="Voltar">&#8592;</button>
+    <h2 id="overlay-titulo">Categoria</h2>
+  </div>
+  <div class="overlay-conteudo">
+
+    <!--
+    ══════════════════════════════════════════════════════════
+    ZONA DE EDIÇÃO — Adiciona os cards dos trabalhadores aqui.
+    Cada categoria tem uma <div class="trabalhadores"> com o
+    ID correspondente. Quando está vazia, aparece a mensagem
+    "Nenhum profissional disponível". Quando adicionares cards,
+    a mensagem desaparece automaticamente.
+
+    EXEMPLO de card (copia e cola dentro da div correta):
+
+    <div class="card-trabalhador">
+      <img src="img/foto-nome.jpg" alt="Nome do trabalhador">
+      <div class="card-trabalhador-info">
+        <h4>Nome Completo</h4>
+        <p class="localizacao">📍 Maputo, Bairro X</p>
+        <div class="avaliacao">
+          <span class="estrelas">★★★★★</span>
+          <span>(5 avaliações)</span>
+        </div>
+        <a href="https://wa.me/258XXXXXXXXX">
+          <button class="btn-contactar">Contactar via WhatsApp</button>
+        </a>
+      </div>
+    </div>
+
+    ══════════════════════════════════════════════════════════
+    -->
+
+    <div class="trabalhadores" id="mecanicos"></div>
+
+
+
+    <div class="trabalhadores" id="eletricistas">
+      <div class="card-trabalhador">
+        <img src="img/adriano.jpg" alt="adriano mugabe">
+
+        <div class="card-trabalhador-info">
+          <h4>adriano dinis </h4>
+
+          <p class="localizacao">Maputo, Matola</p>
+
+          <div class="avaliacao">
+            <span class="estrelas"></span>
+            <span>(10 avaliacao)</span>
+          </div>
+
+          <a href="http://wa.me/849756578">
+            <button class="btn-contactar">Contactar via WhatsApp</button>
+          </a>
+
+
+        </div>
+      </div>
+
+      <!---trabalhador2 eletrecista--->
+
+      <div class="card-trabalhador">
+        <img src="img/eletrecista.jpg" alt="adriano mugabe">
+
+        <div class="card-trabalhador-info">
+          <h4>joa junior </h4>
+
+          <p class="localizacao">Maputo, Matola</p>
+
+          <div class="avaliacao">
+            <span class="estrelas"></span>
+            <span>(10 avaliacao)</span>
+          </div>
+
+          <a href="http://wa.me/849756578">
+            <button class="btn-contactar">Contactar via WhatsApp</button>
+          </a>
+
+
+        </div>
+      </div>
+
+
+
+    </div>
+
+
+
+    <div class="trabalhadores" id="canalizadores"></div>
+    <div class="trabalhadores" id="pedreiros"></div>
+    <div class="trabalhadores" id="carpinteiros"></div>
+    <div class="trabalhadores" id="pintores"></div>
+    <div class="trabalhadores" id="serralheiros"></div>
+    <div class="trabalhadores" id="jardineiros"></div>
+    <div class="trabalhadores" id="tecnicos-ac"></div>
+    <div class="trabalhadores" id="tecnicos-info"></div>
+    <div class="trabalhadores" id="motoristas"></div>
+    <div class="trabalhadores" id="segurancas"></div>
+
+    <div class="vazio" id="vazio-msg">
+      <div class="vazio-icone">👷</div>
+      <h3 id="vazio-titulo">Nenhum profissional disponível</h3>
+      <p>Ainda não há profissionais cadastrados nesta categoria. Em breve teremos novidades.</p>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js/js"></script>
+</body>
+</html>

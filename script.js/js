@@ -1,0 +1,39 @@
+function abrirCategoria(nome, id) {
+  // Esconde todas as divs de trabalhadores
+  document.querySelectorAll('.trabalhadores').forEach(function(div) {
+    div.style.display = 'none';
+  });
+
+  // Mostra apenas a div da categoria escolhida
+  var divCategoria = document.getElementById(id);
+  divCategoria.style.display = 'grid';
+
+  // Verifica se há trabalhadores cadastrados
+  var temCards = divCategoria.children.length > 0;
+  var vazioMsg = document.getElementById('vazio-msg');
+  var vazioTitulo = document.getElementById('vazio-titulo');
+
+  vazioMsg.style.display = temCards ? 'none' : 'flex';
+
+  // Mensagem personalizada: "Nenhum mecânico disponível", etc.
+  var nomeSingular = nome.slice(0, -1).toLowerCase();
+  vazioTitulo.textContent = 'Nenhum ' + nomeSingular + ' disponível';
+
+  // Atualiza o título do overlay e abre
+  document.getElementById('overlay-titulo').textContent = nome;
+  document.getElementById('overlay').classList.add('ativo');
+  document.getElementById('overlay').scrollTop = 0;
+  document.body.style.overflow = 'hidden';
+}
+
+function fecharCategoria() {
+  document.getElementById('overlay').classList.remove('ativo');
+  document.body.style.overflow = '';
+}
+
+// Fechar com tecla Escape
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    fecharCategoria();
+  }
+});
